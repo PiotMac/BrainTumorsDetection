@@ -1,0 +1,9 @@
+brisc2025
+.venv/
+env/
+.idea/
+__pycache__/
+*.pyc
+
+*.log
+.DS_Store
